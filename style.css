@@ -1,0 +1,268 @@
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #f3f6fa;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #19334f;
+}
+
+.container {
+    width: 100%;
+    max-width: 730px;
+    margin: 20px auto;
+}
+
+/* Header */
+.header {
+    background-color: #1c4d7f;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.header h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.header p {
+    color: #c8dff5;
+    font-size: 14px;
+    
+}
+
+.click_here {
+    margin-top: 22px;
+
+}
+
+.click_here a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    background-color: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 8px 13px;
+    margin: 0 3px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+/* Section */
+.section {
+    background-color: white;
+    padding: 25px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.05);
+}
+
+.section h2,
+.contact-section h2 {
+    color: #12477c;
+    font-size: 20px;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+hr {
+    border-top: 1px solid #d6e6f7;
+    margin-bottom: 25px;
+}
+
+/* About Me */
+.about-content {
+    padding: 0 10px;
+}
+
+.profile-img {
+    width: 115px;
+    height: 115px;
+    border-radius: 50%;
+    border: 4px solid #e5f1f8;
+    object-fit: cover;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.about-text {
+    display: inline-block;
+    width: 75%;
+    max-width: 520px;
+    margin-left: 18px;
+}
+
+.about-text p {
+    font-size: 12px;
+    line-height: 2;
+    margin-bottom: 12px;
+}
+
+.blue {
+    color: #0066b3;
+    font-weight: bold;
+}
+
+.github-btn {
+    display: inline-block;
+    background-color: #0866aa;
+    color: white;
+    text-decoration: none;
+    padding: 10px 17px;
+    border-radius: 7px;
+    font-size: 12px;
+}
+
+.github-btn:hover {
+    background-color: #064b80;
+}
+
+/* My Skills */
+.skills-description {
+    font-size: 12px;
+    margin-bottom: 18px;
+}
+
+.skills-container {
+    text-align: center;
+}
+
+.skill-card {
+    display: inline-block;
+    text-align: left;
+    width: 18%;
+    padding: 15px;
+    margin: 5px;
+    min-height: 110px;
+    background-color: #f8fbff;
+    border: 1px solid #e2ecf7;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.04);
+}
+
+.skill-card h3 {
+    color: #0066b3;
+    font-size: 13px;
+    margin-top: 0;
+    margin-bottom: 12px;
+}
+
+.skill-card p {
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+.skill-card:hover {
+    border-color: #0875bd;
+}
+
+/* Experience */
+.experience-card {
+    background-color: #f8fafc;
+    border: 1px solid #e4ebf3;
+    border-left: 3px solid #0875c9;
+    border-radius: 10px;
+    padding: 17px;
+    margin-bottom: 17px;
+}
+
+.company-img {
+    width: 60px;
+    height: 60px;
+    display: inline-block;
+    vertical-align: middle;
+    object-fit: contain;
+    background-color: white;
+    border: 1px solid #dceafa;
+    border-radius: 10px;
+    padding: 5px;
+}
+
+.experience-info {
+    display: inline-block;
+    vertical-align: middle;
+    margin-left: 12px;
+}
+
+.experience-info h3 {
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+
+.experience-info h4 {
+    color: #0066b3;
+    font-size: 11px;
+    margin-bottom: 8px;
+}
+
+.date {
+    font-size: 11px;
+    margin: 0;
+}
+
+.experience-description {
+    font-size: 11px;
+    line-height: 1.6;
+    margin-top: 15px;
+}
+
+/* Contact me */
+.contact-section {
+    background-color: #1c4d7f;
+    color: white;
+    padding: 23px;
+    border-radius: 13px;
+    margin-bottom: 20px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.05);
+}
+
+.contact-section h2 {
+    color: white;
+}
+
+.contact-section hr {
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.contact-section p {
+    font-size: 12px;
+}
+
+.contact-links {
+    margin-top: 12px;
+}
+
+.contact-links a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    background-color: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    padding: 9px 12px;
+    margin: 3px;
+    border-radius: 7px;
+    font-size: 11px;
+}
+
+.contact-links a:hover {
+    background-color: #0875bd;
+}
+
+/* down */
+.down {
+    background-color: #061a35;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    border-radius: 11px;
+    margin-bottom: 20px;
+    font-size: 12px;
+}
+
+.down span {
+    color: #4db9ff;
+    font-weight: bold;
+}
